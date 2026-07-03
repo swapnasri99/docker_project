@@ -1,0 +1,6 @@
+services:
+  app:
+    image: python:3.12-slim
+    ports:
+      - "3000:8000" # laptop port 3000 maps to container port 8000 to run thi we use docker compose up and docker compose down
+    command: python -m http.server 8000
